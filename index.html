@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusForge Pro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-layer-group"></i>
+                <span>FocusForge</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item active">
+                    <i class="fa-solid fa-grid-2"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="tasks.html" class="nav-item">
+                    <i class="fa-solid fa-list-check"></i>
+                    <span>Assignments</span>
+                </a>
+                <a href="pomodoro.html" class="nav-item">
+                    <i class="fa-regular fa-clock"></i>
+                    <span>Focus Timer</span>
+                </a>
+                <a href="progress.html" class="nav-item">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Analytics</span>
+                </a>
+                <a href="leaderboard.html" class="nav-item">
+                    <i class="fa-solid fa-trophy"></i>
+                    <span>Leaderboard</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="profile.html" class="nav-item">
+                    <i class="fa-solid fa-user-circle"></i>
+                    <span>Profile</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-cog"></i>
+                    <span>Settings</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Bar -->
+            <header class="top-bar">
+                <div class="page-title">Dashboard Overview</div>
+                <div class="top-actions">
+                    <div style="position: relative;">
+                        <i class="fa-regular fa-bell"
+                            style="color: var(--text-secondary); font-size: 1.1rem; cursor: pointer;"></i>
+                        <span
+                            style="position: absolute; top: -2px; right: -2px; width: 8px; height: 8px; background: var(--danger); border-radius: 50%;"></span>
+                    </div>
+                    <div class="user-profile-mini">
+                        <img src="https://ui-avatars.com/api/?name=Alex+S&background=0ea5e9&color=fff" alt="User">
+                        <span style="font-size: 0.9rem; font-weight: 500;">Alex S.</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Grid -->
+            <div class="dashboard-grid">
+
+                <!-- Stats Row -->
+                <div class="widget stat-card">
+                    <div class="stat-info">
+                        <h4>Total Assignments</h4>
+                        <div class="value">15</div>
+                    </div>
+                    <div class="stat-icon bg-blue-soft"><i class="fa-solid fa-book"></i></div>
+                </div>
+
+                <div class="widget stat-card">
+                    <div class="stat-info">
+                        <h4>Pending Tasks</h4>
+                        <div class="value">5</div>
+                    </div>
+                    <div class="stat-icon bg-orange-soft"><i class="fa-solid fa-clock"></i></div>
+                </div>
+
+                <div class="widget stat-card">
+                    <div class="stat-info">
+                        <h4>Completed</h4>
+                        <div class="value">10</div>
+                    </div>
+                    <div class="stat-icon bg-green-soft"><i class="fa-solid fa-check-circle"></i></div>
+                </div>
+
+                <div class="widget stat-card">
+                    <div class="stat-info">
+                        <h4>Focus Hours</h4>
+                        <div class="value">32.5</div>
+                    </div>
+                    <div class="stat-icon bg-purple-soft"><i class="fa-solid fa-brain"></i></div>
+                </div>
+
+                <!-- Main Table Widget (Academic Tracker) -->
+                <div class="widget main-table-widget">
+                    <div class="widget-header">
+                        <div class="widget-title">Academic Tracker</div>
+                        <button class="btn-primary">+ Add Task</button>
+                    </div>
+                    <div class="data-table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Class</th>
+                                    <th>Assignment</th>
+                                    <th>Priority</th>
+                                    <th>Status</th>
+                                    <th>Due Date</th>
+                                    <th>Grade</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><span style="font-weight: 600;">Math 101</span></td>
+                                    <td>Calculus Problem Set 4</td>
+                                    <td><span class="badge badge-high">High</span></td>
+                                    <td><span class="badge badge-progress">In Progress</span></td>
+                                    <td>May 20, 2025</td>
+                                    <td>-</td>
+                                </tr>
+                                <tr>
+                                    <td><span style="font-weight: 600;">History</span></td>
+                                    <td>WWII Essay Draft</td>
+                                    <td><span class="badge badge-med">Medium</span></td>
+                                    <td><span class="badge badge-progress">In Progress</span></td>
+                                    <td>May 22, 2025</td>
+                                    <td>-</td>
+                                </tr>
+                                <tr>
+                                    <td><span style="font-weight: 600;">Physics</span></td>
+                                    <td>Lab Report: Optics</td>
+                                    <td><span class="badge badge-low">Low</span></td>
+                                    <td><span class="badge badge-done">Completed</span></td>
+                                    <td>May 15, 2025</td>
+                                    <td>A</td>
+                                </tr>
+                                <tr>
+                                    <td><span style="font-weight: 600;">CS 202</span></td>
+                                    <td>Algorithm Analysis</td>
+                                    <td><span class="badge badge-high">High</span></td>
+                                    <td><span class="badge badge-done">Completed</span></td>
+                                    <td>May 14, 2025</td>
+                                    <td>A-</td>
+                                </tr>
+                                <tr>
+                                    <td><span style="font-weight: 600;">English</span></td>
+                                    <td>Poetry Reading</td>
+                                    <td><span class="badge badge-low">Low</span></td>
+                                    <td><span class="badge badge-done">Completed</span></td>
+                                    <td>May 10, 2025</td>
+                                    <td>B+</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Side Widget: Progress Chart -->
+                <div class="widget side-widget">
+                    <div class="widget-header">
+                        <div class="widget-title">Overall Progress</div>
+                    </div>
+                    <div style="height: 200px; display: flex; align-items: center; justify-content: center;">
+                        <canvas id="progressDoughnut"></canvas>
+                    </div>
+                    <div style="text-align: center; margin-top: 15px;">
+                        <div style="font-size: 2rem; font-weight: 700; color: var(--text-main);">66%</div>
+                        <div style="color: var(--text-secondary); font-size: 0.85rem;">Semester Completion</div>
+                    </div>
+                </div>
+
+                <!-- Side Widget: Upcoming Deadlines -->
+                <div class="widget side-widget">
+                    <div class="widget-header">
+                        <div class="widget-title">Upcoming Deadlines</div>
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 15px;">
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <div
+                                style="background: rgba(239, 68, 68, 0.1); padding: 10px; border-radius: 8px; color: var(--danger); font-weight: 700; text-align: center; min-width: 50px;">
+                                <div>20</div>
+                                <div style="font-size: 0.7rem;">MAY</div>
+                            </div>
+                            <div>
+                                <div style="font-weight: 600; color: var(--text-main);">Calculus Problem Set</div>
+                                <div style="font-size: 0.8rem; color: var(--text-secondary);">Math 101 • 11:59 PM</div>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <div
+                                style="background: rgba(245, 158, 11, 0.1); padding: 10px; border-radius: 8px; color: var(--warning); font-weight: 700; text-align: center; min-width: 50px;">
+                                <div>22</div>
+                                <div style="font-size: 0.7rem;">MAY</div>
+                            </div>
+                            <div>
+                                <div style="font-weight: 600; color: var(--text-main);">WWII Essay Draft</div>
+                                <div style="font-size: 0.8rem; color: var(--text-secondary);">History • 5:00 PM</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+    <script>
+        // Simple Chart for the dashboard
+        const ctx = document.getElementById('progressDoughnut').getContext('2d');
+        new Chart(ctx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Completed', 'Remaining'],
+                datasets: [{
+                    data: [66, 34],
+                    backgroundColor: ['#0ea5e9', '#1f2937'],
+                    borderWidth: 0,
+                    cutout: '75%'
+                }]
+            },
+            options: {
+                plugins: { legend: { display: false } },
+                responsive: true,
+                maintainAspectRatio: false
+            }
+        });
+    </script>
+</body>
+
+</html>

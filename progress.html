@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics - FocusForge Pro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-layer-group"></i>
+                <span>FocusForge</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item">
+                    <i class="fa-solid fa-grid-2"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="tasks.html" class="nav-item">
+                    <i class="fa-solid fa-list-check"></i>
+                    <span>Assignments</span>
+                </a>
+                <a href="pomodoro.html" class="nav-item">
+                    <i class="fa-regular fa-clock"></i>
+                    <span>Focus Timer</span>
+                </a>
+                <a href="progress.html" class="nav-item active">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Analytics</span>
+                </a>
+                <a href="leaderboard.html" class="nav-item">
+                    <i class="fa-solid fa-trophy"></i>
+                    <span>Leaderboard</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="profile.html" class="nav-item">
+                    <i class="fa-solid fa-user-circle"></i>
+                    <span>Profile</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-cog"></i>
+                    <span>Settings</span>
+                </a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="page-title">Performance Analytics</div>
+                <div class="top-actions">
+                    <div class="user-profile-mini">
+                        <img src="https://ui-avatars.com/api/?name=Alex+S&background=0ea5e9&color=fff" alt="User">
+                        <span style="font-size: 0.9rem; font-weight: 500;">Alex S.</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dashboard-grid">
+                <!-- Chart 1 -->
+                <div class="widget" style="grid-column: span 8;">
+                    <div class="widget-header">
+                        <div class="widget-title">Study Hours (Weekly)</div>
+                    </div>
+                    <div style="height: 300px;">
+                        <canvas id="weeklyChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Chart 2 -->
+                <div class="widget" style="grid-column: span 4;">
+                    <div class="widget-header">
+                        <div class="widget-title">Task Distribution</div>
+                    </div>
+                    <div style="height: 300px; display: flex; align-items: center; justify-content: center;">
+                        <canvas id="pieChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Chart 3 -->
+                <div class="widget" style="grid-column: span 12;">
+                    <div class="widget-header">
+                        <div class="widget-title">Subject Performance (Grades)</div>
+                    </div>
+                    <div style="height: 300px;">
+                        <canvas id="gradeChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script>
+        // Weekly Chart
+        new Chart(document.getElementById('weeklyChart'), {
+            type: 'bar',
+            data: {
+                labels: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
+                datasets: [{
+                    label: 'Hours',
+                    data: [4, 5.5, 3, 6, 4.5, 2, 5],
+                    backgroundColor: '#0ea5e9',
+                    borderRadius: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: { grid: { color: 'rgba(255,255,255,0.05)' } },
+                    x: { grid: { display: false } }
+                }
+            }
+        });
+
+        // Pie Chart
+        new Chart(document.getElementById('pieChart'), {
+            type: 'doughnut',
+            data: {
+                labels: ['Math', 'Science', 'History', 'English'],
+                datasets: [{
+                    data: [40, 30, 20, 10],
+                    backgroundColor: ['#0ea5e9', '#8b5cf6', '#f59e0b', '#10b981'],
+                    borderWidth: 0
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { position: 'bottom' } }
+            }
+        });
+
+        // Grade Chart
+        new Chart(document.getElementById('gradeChart'), {
+            type: 'line',
+            data: {
+                labels: ['Week 1', 'Week 2', 'Week 3', 'Week 4'],
+                datasets: [{
+                    label: 'Average Grade %',
+                    data: [85, 88, 87, 92],
+                    borderColor: '#10b981',
+                    backgroundColor: 'rgba(16, 185, 129, 0.1)',
+                    fill: true,
+                    tension: 0.4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: { grid: { color: 'rgba(255,255,255,0.05)' }, min: 60, max: 100 }
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>

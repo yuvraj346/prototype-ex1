@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboard - FocusForge 2.0</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-bolt"></i>
+                <span>FocusForge 2.0</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="tasks.html" class="nav-item">
+                    <i class="fa-solid fa-list-check"></i>
+                    <span>Tasks</span>
+                </a>
+                <a href="pomodoro.html" class="nav-item">
+                    <i class="fa-regular fa-clock"></i>
+                    <span>Pomodoro</span>
+                </a>
+                <a href="progress.html" class="nav-item">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Progress</span>
+                </a>
+                <a href="leaderboard.html" class="nav-item active">
+                    <i class="fa-solid fa-trophy"></i>
+                    <span>Leaderboard</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-calendar-week"></i>
+                    <span>Weekly Plan</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-medal"></i>
+                    <span>Badges</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="profile.html" class="nav-item">
+                    <i class="fa-solid fa-user"></i>
+                    <span>Profile</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Settings</span>
+                </a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="top-icons">
+                    <div class="icon-btn"><i class="fa-regular fa-bell"></i></div>
+                    <div class="icon-btn"><i class="fa-regular fa-user"></i></div>
+                </div>
+            </header>
+
+            <div class="dashboard-grid" style="grid-template-columns: 1fr;">
+                <div class="glass-card">
+                    <h2>Global Leaderboard</h2>
+                    <div style="margin-top: 20px;">
+
+                        <!-- Header -->
+                        <div
+                            style="display: flex; padding: 10px; border-bottom: 1px solid rgba(255,255,255,0.1); color: var(--text-muted);">
+                            <span style="width: 50px;">#</span>
+                            <span style="flex: 1;">User</span>
+                            <span style="width: 100px;">Level</span>
+                            <span style="width: 100px;">XP</span>
+                        </div>
+
+                        <!-- Row 1 -->
+                        <div
+                            style="display: flex; align-items: center; padding: 15px 10px; border-bottom: 1px solid rgba(255,255,255,0.05);">
+                            <span style="width: 50px; color: #f1c40f;"><i class="fa-solid fa-crown"></i> 1</span>
+                            <div style="flex: 1; display: flex; align-items: center; gap: 10px;">
+                                <img src="https://ui-avatars.com/api/?name=Sarah&background=random"
+                                    style="width: 30px; height: 30px; border-radius: 50%;">
+                                <span>Sarah J.</span>
+                            </div>
+                            <span style="width: 100px;">Lvl 12</span>
+                            <span style="width: 100px; color: var(--primary-neon);">5400</span>
+                        </div>
+
+                        <!-- Row 2 -->
+                        <div
+                            style="display: flex; align-items: center; padding: 15px 10px; border-bottom: 1px solid rgba(255,255,255,0.05);">
+                            <span style="width: 50px; color: #bdc3c7;">2</span>
+                            <div style="flex: 1; display: flex; align-items: center; gap: 10px;">
+                                <img src="https://ui-avatars.com/api/?name=Mike&background=random"
+                                    style="width: 30px; height: 30px; border-radius: 50%;">
+                                <span>Mike T.</span>
+                            </div>
+                            <span style="width: 100px;">Lvl 10</span>
+                            <span style="width: 100px; color: var(--primary-neon);">4800</span>
+                        </div>
+
+                        <!-- Your Row -->
+                        <div
+                            style="display: flex; align-items: center; padding: 15px 10px; background: rgba(0, 243, 255, 0.1); border-radius: 10px; margin: 10px 0; border: 1px solid var(--primary-neon);">
+                            <span style="width: 50px;">15</span>
+                            <div style="flex: 1; display: flex; align-items: center; gap: 10px;">
+                                <img src="https://ui-avatars.com/api/?name=Student+User&background=00f3ff&color=fff"
+                                    style="width: 30px; height: 30px; border-radius: 50%;">
+                                <span>You</span>
+                            </div>
+                            <span style="width: 100px;">Lvl 5</span>
+                            <span style="width: 100px; color: var(--primary-neon);">1200</span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>

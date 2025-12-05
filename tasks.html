@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignments - FocusForge Pro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-layer-group"></i>
+                <span>FocusForge</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item">
+                    <i class="fa-solid fa-grid-2"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="tasks.html" class="nav-item active">
+                    <i class="fa-solid fa-list-check"></i>
+                    <span>Assignments</span>
+                </a>
+                <a href="pomodoro.html" class="nav-item">
+                    <i class="fa-regular fa-clock"></i>
+                    <span>Focus Timer</span>
+                </a>
+                <a href="progress.html" class="nav-item">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Analytics</span>
+                </a>
+                <a href="leaderboard.html" class="nav-item">
+                    <i class="fa-solid fa-trophy"></i>
+                    <span>Leaderboard</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="profile.html" class="nav-item">
+                    <i class="fa-solid fa-user-circle"></i>
+                    <span>Profile</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-cog"></i>
+                    <span>Settings</span>
+                </a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="page-title">All Assignments</div>
+                <div class="top-actions">
+                    <div class="user-profile-mini">
+                        <img src="https://ui-avatars.com/api/?name=Alex+S&background=0ea5e9&color=fff" alt="User">
+                        <span style="font-size: 0.9rem; font-weight: 500;">Alex S.</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dashboard-grid" style="grid-template-columns: 1fr;">
+                <div class="widget" style="min-height: 80vh;">
+                    <div class="widget-header">
+                        <div class="widget-title">Master Task List</div>
+                        <div style="display: flex; gap: 10px;">
+                            <input type="text" placeholder="Search tasks..."
+                                style="background: var(--bg-dark); border: 1px solid var(--border-color); color: white; padding: 8px 12px; border-radius: 6px; outline: none;">
+                            <button class="btn-primary">+ New Assignment</button>
+                        </div>
+                    </div>
+
+                    <div class="data-table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th style="width: 40px;"><input type="checkbox"></th>
+                                    <th>Assignment Name</th>
+                                    <th>Class</th>
+                                    <th>Priority</th>
+                                    <th>Status</th>
+                                    <th>Due Date</th>
+                                    <th>Progress</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td><strong>Calculus Problem Set 4</strong></td>
+                                    <td>Math 101</td>
+                                    <td><span class="badge badge-high">High</span></td>
+                                    <td><span class="badge badge-progress">In Progress</span></td>
+                                    <td>May 20, 2025</td>
+                                    <td style="width: 150px;">
+                                        <div class="progress-container">
+                                            <div class="progress-bar" style="width: 40%;"></div>
+                                        </div>
+                                    </td>
+                                    <td><i class="fa-solid fa-ellipsis-vertical"
+                                            style="color: var(--text-secondary); cursor: pointer;"></i></td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td><strong>WWII Essay Draft</strong></td>
+                                    <td>History</td>
+                                    <td><span class="badge badge-med">Medium</span></td>
+                                    <td><span class="badge badge-progress">In Progress</span></td>
+                                    <td>May 22, 2025</td>
+                                    <td>
+                                        <div class="progress-container">
+                                            <div class="progress-bar" style="width: 10%;"></div>
+                                        </div>
+                                    </td>
+                                    <td><i class="fa-solid fa-ellipsis-vertical"
+                                            style="color: var(--text-secondary); cursor: pointer;"></i></td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox" checked></td>
+                                    <td style="text-decoration: line-through; color: var(--text-muted);">Lab Report:
+                                        Optics</td>
+                                    <td>Physics</td>
+                                    <td><span class="badge badge-low">Low</span></td>
+                                    <td><span class="badge badge-done">Completed</span></td>
+                                    <td>May 15, 2025</td>
+                                    <td>
+                                        <div class="progress-container">
+                                            <div class="progress-bar" style="width: 100%; background: var(--success);">
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><i class="fa-solid fa-ellipsis-vertical"
+                                            style="color: var(--text-secondary); cursor: pointer;"></i></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>

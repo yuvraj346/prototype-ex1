@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro - FocusForge 2.0</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .fullscreen-pomo {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+        }
+
+        .huge-timer {
+            font-size: 8rem;
+            font-weight: 700;
+            color: var(--primary-neon);
+            text-shadow: 0 0 30px var(--primary-neon);
+            margin: 20px 0;
+        }
+
+        .quote {
+            font-size: 1.5rem;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            font-style: italic;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="fullscreen-pomo">
+        <a href="index.html"
+            style="position: absolute; top: 30px; left: 30px; color: var(--text-muted); text-decoration: none; font-size: 1.2rem;">
+            <i class="fa-solid fa-arrow-left"></i> Back to Dashboard
+        </a>
+
+        <div class="quote">"Stay Focused ✨"</div>
+
+        <div class="huge-timer">25:00</div>
+
+        <div class="pomo-controls" style="gap: 30px;">
+            <button class="focus-btn" style="padding: 15px 40px; font-size: 1.5rem;">Start</button>
+            <button class="btn-small" style="padding: 15px 30px; font-size: 1.2rem;">Reset</button>
+        </div>
+    </div>
+</body>
+
+</html>
